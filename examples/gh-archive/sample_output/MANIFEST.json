@@ -1,0 +1,17 @@
+{
+  "source": "gh-archive",
+  "subject_code": "D",
+  "extracted_at_utc": "2026-09-15T14:03:22Z",
+  "date_range": {
+    "from": "2024-01-15",
+    "to": "2024-01-15"
+  },
+  "partition_scheme": "year/month/day",
+  "record_count": 5000,
+  "file_count": 1,
+  "total_bytes": 153939,
+  "schema_version": "1.0",
+  "ingestion_commit": "unknown",
+  "known_issues_count": 6,
+  "notes": "Fichiers horaires publics (data.gharchive.org). Démo : 5000 premiers événements écrits. Volume cible ~107 M evts/mois (~14,6 Go gz), ~3,1 Md cumulés → historique via BigQuery `githubarchive` (partition JOUR, jamais SELECT *). Déséquilibre de classes fort (PushEvent domine). Étoiles = cible cumulative (fuite temporelle) → split par created_at."
+}

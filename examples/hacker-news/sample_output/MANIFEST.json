@@ -1,0 +1,17 @@
+{
+  "source": "hacker-news",
+  "subject_code": "C",
+  "extracted_at_utc": "2026-09-15T14:03:22Z",
+  "date_range": {
+    "from": "2026-07-11",
+    "to": "2026-07-15"
+  },
+  "partition_scheme": "year/month",
+  "record_count": 39,
+  "file_count": 1,
+  "total_bytes": 11568,
+  "schema_version": "1.0",
+  "ingestion_commit": "unknown",
+  "known_issues_count": 2,
+  "notes": "Flux récent via API Firebase. Historique complet -> BigQuery hacker_news. score/descendants = cibles (fuite temporelle)."
+}

@@ -1,0 +1,17 @@
+{
+  "source": "nyc-taxis",
+  "subject_code": "A",
+  "extracted_at_utc": "2026-09-15T14:03:22Z",
+  "date_range": {
+    "from": "2024-01-01",
+    "to": "2024-01-01"
+  },
+  "partition_scheme": "year/month",
+  "record_count": 5000,
+  "file_count": 2,
+  "total_bytes": 128118,
+  "schema_version": "1.0",
+  "ingestion_commit": "unknown",
+  "known_issues_count": 5,
+  "notes": "Tranche de démonstration : 5000 lignes de yellow_tripdata_2024-01.parquet (fichier complet ~3 M lignes, ~50 Mo, NON committé). Volume cible (échelle M2) : ~3 milliards de trajets depuis 2009, multi-Go → Spark/cloud. Horodatages TLC = heure locale NY convertie en UTC ; partition year/month dérivée de l'heure locale de pickup. Angle original attendu : fusion météo/événements/congestion pricing 2025."
+}

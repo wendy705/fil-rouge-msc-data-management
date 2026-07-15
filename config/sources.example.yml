@@ -1,0 +1,22 @@
+# Paramètres d'ingestion — AUCUN secret ici (les clés passent par .env).
+# Copier en config/sources.yml et adapter à votre sujet.
+
+subject_code: "C"            # A–E ou Alt
+source: "hacker-news"
+
+# Fenêtre à ingérer
+date_from: "2024-01-01"
+date_to:   "2024-01-31"
+
+# Où écrire (conforme au contrat : data/raw/<source>/)
+output_dir: "data/raw/hacker-news"
+
+# Paramètres propres au sujet (exemples)
+# openaq:
+#   countries: ["FR", "IT", "DE"]
+#   parameters: ["pm25", "no2", "o3"]
+# nyc_taxis:
+#   service: "yellow"        # yellow | green | fhvhv
+#   months: ["2025-01", "2025-02"]
+# gdelt:
+#   table: "events"          # events | mentions | gkg

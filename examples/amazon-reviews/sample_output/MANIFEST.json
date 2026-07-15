@@ -1,0 +1,17 @@
+{
+  "source": "amazon-reviews",
+  "subject_code": "Alt.2",
+  "extracted_at_utc": "2026-09-15T14:03:22Z",
+  "date_range": {
+    "from": "2004-08-15",
+    "to": "2023-03-11"
+  },
+  "partition_scheme": "year/month",
+  "record_count": 2000,
+  "file_count": 140,
+  "total_bytes": 1909088,
+  "schema_version": "1.0",
+  "ingestion_commit": "unknown",
+  "known_issues_count": 6,
+  "notes": "Streaming direct du début de All_Beauty.jsonl.gz (McAuley lab) — PAS d'API temps réel. timestamp = MILLISECONDES epoch (/1000). rating = label sentiment ; helpful_vote = cible (fuite temporelle). Reco au niveau parent_asin. Licence CC BY-SA 4.0. Volume cible 571 M."
+}

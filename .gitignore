@@ -1,0 +1,14 @@
+# Secrets — JAMAIS commités (le contrat l'exige)
+.env
+
+# Données volumineuses — on versionne le code + un échantillon, pas le lot brut
+data/raw/
+data/interim/
+!data/sample/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/

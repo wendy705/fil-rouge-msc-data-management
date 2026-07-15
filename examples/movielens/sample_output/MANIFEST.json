@@ -1,0 +1,17 @@
+{
+  "source": "movielens",
+  "subject_code": "Alt.1",
+  "extracted_at_utc": "2026-09-15T14:03:22Z",
+  "date_range": {
+    "from": "1996-03-29",
+    "to": "2018-09-24"
+  },
+  "partition_scheme": "year/month",
+  "record_count": 100836,
+  "file_count": 267,
+  "total_bytes": 5012818,
+  "schema_version": "1.0",
+  "ingestion_commit": "unknown",
+  "known_issues_count": 5,
+  "notes": "DÉMO ml-latest-small (~100 K notes). CIBLE échelle M2 = ml-32m (~32 M notes, ~239 Mo). Licence NON COMMERCIALE (pas de déploiement public commercial). Enrichissement TMDB : chemin de code présent, NON exécuté ici (TMDB_API_KEY absente). 'big data' = coût de calcul ALS, pas volumétrie."
+}
