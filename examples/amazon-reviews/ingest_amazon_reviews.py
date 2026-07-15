@@ -28,7 +28,9 @@ début d'une PETITE catégorie (All_Beauty) — suffisant pour démontrer le pip
 de bout en bout. Le chargeur HuggingFace `datasets` étant cassé sur versions
 récentes, on privilégie le téléchargement direct (voir README / known_issues).
 
-Licence de la source : CC BY-SA 4.0 (partage à l'identique) — crucial pour M4.
+Licence : packaging du dataset sous MIT ; le TEXTE des avis reste régi par les
+Amazon Customer Reviews Terms of Use. Citation obligatoire : Hou et al., ACL 2024
+(« Bridging Language and Items for Retrieval and Recommendation »). Crucial M4.
 
 Lancement :
     python ingest_amazon_reviews.py --category All_Beauty --limit 2000
@@ -160,7 +162,8 @@ def main() -> None:
             f"Streaming direct du début de {args.category}.jsonl.gz (McAuley lab) "
             "— PAS d'API temps réel. timestamp = MILLISECONDES epoch (/1000). "
             "rating = label sentiment ; helpful_vote = cible (fuite temporelle). "
-            "Reco au niveau parent_asin. Licence CC BY-SA 4.0. Volume cible 571 M."
+            "Reco au niveau parent_asin. Licence : packaging MIT + Amazon Customer "
+            "Reviews ToU (texte) ; citer Hou et al. ACL 2024. Volume cible 571 M."
         ),
     )
     manifest.write_manifest(man, out_base)

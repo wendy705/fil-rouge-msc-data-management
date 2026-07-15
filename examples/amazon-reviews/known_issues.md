@@ -20,10 +20,14 @@
    dans l'échantillon) → accuracy trompeuse, prévoir des métriques par classe.
    `verified_purchase` biaisé selon la catégorie. Contenu **anglophone** →
    non représentatif pour généraliser un « sentiment » hors périmètre e-commerce.
-6. **Licence CC BY-SA 4.0 (partage à l'identique).** Toute redistribution ou
-   produit dérivé (dataset nettoyé, modèle publié avec les données) doit
-   **conserver la même licence** et **créditer** la source. Contrainte
-   **cruciale pour M4** (industrialisation / mise à disposition).
+6. **Licence — packaging MIT + Amazon Customer Reviews ToU (texte).** Le dataset
+   (packaging McAuley Lab) est sous **licence MIT**, mais le **texte des avis**
+   reste soumis aux **Amazon Customer Reviews Terms of Use** : toute
+   redistribution du texte suppose d'accepter la politique d'Amazon. **Citation
+   obligatoire** : Hou et al., *« Bridging Language and Items for Retrieval and
+   Recommendation »*, ACL 2024. Contrainte **cruciale pour M4** (produit public :
+   pas d'usage contraire aux ToU d'Amazon). *(NB : la mention « CC BY-SA » qui
+   circulait était erronée.)*
 
 ## Autres points pour M2 (non bloquants)
 - **Petits fichiers.** L'échantillon de 2 000 lignes produit **140 fichiers** de

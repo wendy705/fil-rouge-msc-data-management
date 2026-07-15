@@ -63,9 +63,13 @@ ce pipeline) : plus stable, pas de dépendance au loader.
 
 ## Licence — à retenir pour M4
 
-Le corpus est diffusé en **CC BY-SA 4.0** (partage à l'identique) : toute
-redistribution ou produit dérivé doit **conserver la même licence** et créditer
-la source. À anticiper avant toute mise à disposition en M4.
+Le **packaging** du dataset (McAuley Lab) est sous **licence MIT**, mais le
+**texte des avis** reste régi par les **Amazon Customer Reviews Terms of Use** :
+toute redistribution du texte suppose d'accepter la politique d'Amazon.
+**Citation obligatoire** : Hou et al., *« Bridging Language and Items for
+Retrieval and Recommendation »*, ACL 2024. À anticiper avant toute mise à
+disposition en M4 (pas d'usage contraire aux ToU d'Amazon).
+*(La mention « CC BY-SA » qui circulait dans les documents était erronée.)*
 
 ## Ce que reçoit M2
 

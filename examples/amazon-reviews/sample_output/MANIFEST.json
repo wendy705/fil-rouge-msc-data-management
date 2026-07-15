@@ -13,5 +13,5 @@
   "schema_version": "1.0",
   "ingestion_commit": "unknown",
   "known_issues_count": 6,
-  "notes": "Streaming direct du début de All_Beauty.jsonl.gz (McAuley lab) — PAS d'API temps réel. timestamp = MILLISECONDES epoch (/1000). rating = label sentiment ; helpful_vote = cible (fuite temporelle). Reco au niveau parent_asin. Licence CC BY-SA 4.0. Volume cible 571 M."
+  "notes": "Streaming direct du début de All_Beauty.jsonl.gz (McAuley lab) — PAS d'API temps réel. timestamp = MILLISECONDES epoch (/1000). rating = label sentiment ; helpful_vote = cible (fuite temporelle). Reco au niveau parent_asin. Licence : packaging MIT + Amazon Customer Reviews ToU (texte) ; citer Hou et al. ACL 2024. Volume cible 571 M."
 }

@@ -16,6 +16,7 @@ M2 (Big Data), M3 (ML) et M4 (Intégration).
 | `ingest_template.py` | Le gabarit à copier pour écrire votre pipeline. |
 | `config/sources.example.yml` | Modèle de configuration (sans secret). |
 | `examples/<source>/` | **Une référence complète par jeu de données** (code + dictionnaire + échantillon). Le « à quoi doit ressembler un bon rendu ». |
+| `DATA_LICENSES.md` | Licences & attributions des échantillons de données (citations MovieLens & Amazon obligatoires). |
 
 ## Démarrage rapide
 
